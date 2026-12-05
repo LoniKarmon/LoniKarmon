@@ -13,6 +13,13 @@
 
 Cybersecurity engineer and red teamer. I like taking things apart — binaries, engines, protocols — and I build with AI as much as I attack with it: AI-assisted development, local inference, and automation that does the repetitive parts of a real engagement.
 
+## Experience
+
+| | |
+|---|---|
+| **Systems & security** | Windows internals · Linux · kernel development · reverse engineering (Ghidra) · C/C++ |
+| **Building** | Fullstack (React / Express / TypeScript) · inference engines & AI infrastructure · AI-assisted development workflows |
+
 ## What I work on in the open
 
 **Reverse engineering & security tooling**
@@ -36,6 +43,6 @@ Cybersecurity engineer and red teamer. I like taking things apart — binaries, 
 
 ## Hand me work
 
-Red team tooling, reverse engineering, inference engines, or anything where **security meets AI** — open an issue or reach out. I'll take a scoped task and prove it out.
+Red team tooling, **Windows internals or kernel work**, reverse engineering, fullstack builds — or anything where **security meets AI**. Open an issue or reach out. I'll take a scoped task and prove it out.
 
 <p align="center"><sub>Public activity only — most of my day job lives in private repos. This is what I'm proud to point at.</sub></p>
