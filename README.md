@@ -1,34 +1,38 @@
-# Hi, I'm Loni 👋
+<p align="center">
+  <a href="https://github.com/LoniKarmon"><img src="assets/banner.svg" alt="LoniKarmon — AI inference engines, game recompilations, C/C++ systems. Every PR verified on real hardware, merges welcome." width="100%"></a>
+</p>
 
-I work on **systems that ship** — inference engines, recompilations, and low-level C/C++ — and I like landing changes that real hardware and real users confirm.
-
-## What I'm working on in the open
-
-### 🧠 [Strata](https://github.com/Niko1221/Strata) — big AI models on any consumer hardware
-One-click installs for large language models across Intel, AMD, Nvidia and Apple hardware. I contribute to the **C++ engine** side:
-
-- **Open PR:** [#8120 — serve: an unlisted Qwen4 GGUF name keeps the MTP sidecar the config names](https://github.com/Niko1221/Strata/pull/8120) — **review and merge welcome 🙏**
-- Comfortable in the serve/spec-decode path, install jobs, and platform-specific draft layers (CUDA / Metal / oneAPI).
-
-### 🗡️ [SavageWindRecomp](https://github.com/LoniKarmon/SavageWindRecomp) — Zelda: Breath of the Wild, recompiled
-Tracking and contributing toward a **static recompilation of BOTW (Switch v1.9.0) for Windows and Linux**. Reverse engineering, Ghidra, and making a console game run natively — bring your own dump, no game files included.
-
-### 🛠️ Foundations (public repos)
-- [C-file-manager](https://github.com/LoniKarmon/C-file-manager) — a file manager written in C
-- [C-Linked-List](https://github.com/LoniKarmon/C-Linked-List) — linked-list implementation in C++
-- [Chat-Website-React-Express](https://github.com/LoniKarmon/Chat-Website-React-Express) — real-time chat with React + Express
-
-## How I work (so merging me is easy)
-
-- **Small, focused PRs** — one change per PR, descriptive titles, clear "why" in the description.
-- **Verified before submission** — engine changes are built and exercised on the actual target platform, not just "looks right".
-- **Docs and tests travel with the fix** — if behavior changes, the surrounding docs and checks change too.
-
-## Want to merge something of mine? Or hand me work?
-
-- Review or ping me on [#8120](https://github.com/Niko1221/Strata/pull/8120) — it's ready for a second pair of eyes.
-- If you maintain a **C/C++ engine, a game-recomp project, or anything needing reverse engineering**, open an issue or reach out — I'm happy to take a scoped task and prove it out.
+<p align="center">
+  <a href="https://github.com/Niko1221/Strata/pull/8120"><img src="https://img.shields.io/badge/Strata_PR_%238120-ready_for_review-238636?style=flat-square&logo=github&logoColor=white" alt="Strata PR #8120 — ready for review"></a>
+  <img src="https://img.shields.io/badge/C%2B%2B-inference_engine-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++ inference engine">
+  <img src="https://img.shields.io/badge/C-systems-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C systems">
+  <img src="https://img.shields.io/badge/reverse_engineering-BOTW_recomp-6E40C9?style=flat-square&logo=gnometerminal&logoColor=white" alt="Reverse engineering — BOTW recomp">
+</p>
 
 ---
 
-<sub>Public activity only — most of my day job lives in private repos. The stuff above is what I'm proud to point at.</sub>
+## Ready to merge
+
+**[Strata #8120](https://github.com/Niko1221/Strata/pull/8120)** — *serve: an unlisted Qwen4 GGUF name keeps the MTP sidecar the config names*
+
+A focused engine fix: when a Qwen4 GGUF ships under a name the model list doesn't know, the MTP sidecar resolution follows the config instead of silently mismatching. Small diff, clear failure mode, covered by the existing serve path — **a second pair of eyes on this one is all it needs.**
+
+## What I build in the open
+
+| | |
+|---|---|
+| **[Strata](https://github.com/Niko1221/Strata)** | Big AI models on any consumer hardware — one-click installs, C++ inference engine across Intel / AMD / Nvidia / Apple. I work the engine side: serve path, install jobs, platform draft layers. |
+| **[SavageWindRecomp](https://github.com/LoniKarmon/SavageWindRecomp)** | Static recompilation of *Zelda: Breath of the Wild* (Switch v1.9.0) for Windows & Linux — Ghidra, RE, making a console game run natively. |
+| **[C-file-manager](https://github.com/LoniKarmon/C-file-manager)** · **[C-Linked-List](https://github.com/LoniKarmon/C-Linked-List)** · **[Chat-Website-React-Express](https://github.com/LoniKarmon/Chat-Website-React-Express)** | Foundations: a file manager in C, C++ data-structure work, and a real-time React/Express chat app. |
+
+## How I work
+
+- **Small, focused PRs** — one change each, descriptive titles, the "why" spelled out.
+- **Verified before submission** — built and exercised on the actual target platform, not just "looks right".
+- **Docs and tests travel with the fix.**
+
+## Hand me work
+
+Maintaining a **C/C++ engine, a game-recomp project, or anything that needs reverse engineering**? Open an issue or ping me on [#8120](https://github.com/Niko1221/Strata/pull/8120) — I'll take a scoped task and prove it out.
+
+<p align="center"><sub>Public activity only — most of my day job lives in private repos. This is what I'm proud to point at.</sub></p>
