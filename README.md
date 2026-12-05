@@ -7,18 +7,19 @@
   <img src="https://img.shields.io/badge/working_with-AI-f78166?style=flat-square&logo=openai&logoColor=white" alt="Working with AI">
   <img src="https://img.shields.io/badge/reverse_engineering-Ghidra-6E40C9?style=flat-square&logo=gnometerminal&logoColor=white" alt="Reverse engineering with Ghidra">
   <img src="https://img.shields.io/badge/C%2FC%2B%2B-systems-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C/C++ systems">
+  <img src="https://img.shields.io/badge/side_projects-games_%26_AI_tools-db61a2?style=flat-square&logo=steam&logoColor=white" alt="Side projects: games & AI tools">
 </p>
 
 ---
 
-Cybersecurity engineer and red teamer. I like taking things apart — binaries, engines, protocols — and I build with AI as much as I attack with it: AI-assisted development, local inference, and automation that does the repetitive parts of a real engagement.
+Cybersecurity engineer and red teamer. I like taking things apart — binaries, engines, protocols — and I build with AI as much as I attack with it: AI-assisted development, local inference, and automation that does the repetitive parts of a real engagement. And when I'm not doing any of that, I'm usually working on **games and fun AI tools**.
 
 ## Experience
 
 | | |
 |---|---|
 | **Systems & security** | Windows internals · Linux · kernel development · reverse engineering (Ghidra) · C/C++ |
-| **Building** | Fullstack (React / Express / TypeScript) · inference engines & AI infrastructure · AI-assisted development workflows |
+| **Building** | Fullstack (React / Express / TypeScript) · inference engines & AI infrastructure · games & fun AI tools |
 
 ## Open source — contributions in flight
 
@@ -45,6 +46,6 @@ I'm not the lead developer on these projects — I fork them, dig in, and push w
 
 ## Hand me work
 
-Red team tooling, **Windows internals or kernel work**, reverse engineering, fullstack builds — or anything where **security meets AI**. Open an issue or reach out. I'll take a scoped task and prove it out.
+Red team tooling, **Windows internals or kernel work**, reverse engineering, fullstack builds, **games, or fun AI tools** — open an issue or reach out. I'll take a scoped task and prove it out.
 
 <p align="center"><sub>Public activity only — most of my day job lives in private repos. This is what I'm proud to point at.</sub></p>
