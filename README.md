@@ -20,18 +20,20 @@ Cybersecurity engineer and red teamer. I like taking things apart — binaries, 
 | **Systems & security** | Windows internals · Linux · kernel development · reverse engineering (Ghidra) · C/C++ |
 | **Building** | Fullstack (React / Express / TypeScript) · inference engines & AI infrastructure · AI-assisted development workflows |
 
-## What I work on in the open
+## Open source — contributions in flight
 
-**Reverse engineering & security tooling**
+I'm not the lead developer on these projects — I fork them, dig in, and push work upstream. Nothing merged yet; my PRs are in review and welcome a second pair of eyes.
 
-- **[SavageWindRecomp](https://github.com/LoniKarmon/SavageWindRecomp)** — static recompilation of *Zelda: Breath of the Wild* (Switch v1.9.0) for Windows & Linux. Ghidra-heavy work: turning a console binary into readable, native code.
-- **[ARTEX](https://github.com/BaaRai/ARTEX)** — AI autonomous penetration testing: self-hosted, model-agnostic, evidence-backed findings. The intersection of red teaming and AI is where I spend a lot of my free cycles.
+**Contributing to**
 
-**AI infrastructure**
+- **[Strata](https://github.com/Niko1221/Strata)** — big AI models on any consumer hardware: one-click installs, C++ inference engine across Intel / AMD / Nvidia / Apple. My first upstream engine fix — serve-path MTP sidecar resolution for unlisted Qwen4 GGUF names — is up in [#8120](https://github.com/Niko1221/Strata/pull/8120), awaiting review.
 
-- **[Strata](https://github.com/Niko1221/Strata)** — big AI models on any consumer hardware: one-click installs, C++ inference engine across Intel / AMD / Nvidia / Apple. I contribute to the engine (serve path, install jobs, platform draft layers); currently up a focused fix in [#8120](https://github.com/Niko1221/Strata/pull/8120).
+**Tracking & learning from**
 
-**Foundations**
+- **[SavageWindRecomp](https://github.com/LoniKarmon/SavageWindRecomp)** — my fork of the static recompilation of *Zelda: Breath of the Wild* (Switch v1.9.0) for Windows & Linux. Ghidra-heavy codebase I'm working through; contributions to follow.
+- **[ARTEX](https://github.com/BaaRai/ARTEX)** — AI autonomous penetration testing: self-hosted, model-agnostic, evidence-backed findings. Where I spend free cycles exploring the red-team × AI intersection.
+
+**My own smaller projects**
 
 - **[C-file-manager](https://github.com/LoniKarmon/C-file-manager)** · **[C-Linked-List](https://github.com/LoniKarmon/C-Linked-List)** · **[Chat-Website-React-Express](https://github.com/LoniKarmon/Chat-Website-React-Express)**
 
